@@ -4,3 +4,9 @@ One hot encoding: Use it when you have two variables that are not integer or flo
 
 Now you delete the first column. The absence of one in the other 2 variables tells that the first one was present.
 We do not give 0,1,2 because the two gives it sense that 2 is more important than one.
+
+<h3>Practical</h3>
+Get dummies using Pandas:(not recommended as it does not remember the category you put it into)
+
+<img width="1730" height="187" alt="image" src="https://github.com/user-attachments/assets/cd9bdc58-5167-4cdf-be9d-c5102bc0ae4e" />
+
